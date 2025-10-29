@@ -1,0 +1,21 @@
+{
+  "common": {
+    "language": "భాష",
+    "language_selected": "భాష ఎంచుకోబడింది",
+    "voice_assist": "వాయిస్ సహాయం",
+    "confirm": "నిర్ధారించు",
+    "cancel": "రద్దు"
+  },
+  "auth": {
+    "login": "లాగిన్",
+    "mobile": "మొబైల్ నంబర్",
+    "otp": "ఓటీపీ"
+  },
+  "booking": {
+    "browse_equipment": "పరికరాలను చూడండి",
+    "select_date": "తేదీ ఎంచుకోండి",
+    "select_time": "సమయం ఎంచుకోండి",
+    "duration_hours": "వ్యవధి (గంటలు)",
+    "hire_driver": "డ్రైవర్ ని అద్దెకు తీసుకోండి"
+  }
+}

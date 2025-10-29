@@ -1,0 +1,21 @@
+{
+  "common": {
+    "language": "Language",
+    "language_selected": "Language selected",
+    "voice_assist": "Voice Assistance",
+    "confirm": "Confirm",
+    "cancel": "Cancel"
+  },
+  "auth": {
+    "login": "Login",
+    "mobile": "Mobile Number",
+    "otp": "OTP"
+  },
+  "booking": {
+    "browse_equipment": "Browse Equipment",
+    "select_date": "Select Date",
+    "select_time": "Select Time",
+    "duration_hours": "Duration (hours)",
+    "hire_driver": "Hire Driver"
+  }
+}

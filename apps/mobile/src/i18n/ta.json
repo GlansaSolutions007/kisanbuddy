@@ -1,0 +1,21 @@
+{
+  "common": {
+    "language": "மொழி",
+    "language_selected": "மொழி தேர்ந்தெடுக்கப்பட்டது",
+    "voice_assist": "குரல் உதவி",
+    "confirm": "உறுதிப்படுத்து",
+    "cancel": "ரத்து செய்"
+  },
+  "auth": {
+    "login": "உள்நுழை",
+    "mobile": "மொபைல் எண்",
+    "otp": "OTP"
+  },
+  "booking": {
+    "browse_equipment": "உபகரணங்களை உலாவவும்",
+    "select_date": "தேதி தேர்வு",
+    "select_time": "நேரம் தேர்வு",
+    "duration_hours": "காலம் (மணி)",
+    "hire_driver": "ஓட்டுநரை அமர்த்தவும்"
+  }
+}

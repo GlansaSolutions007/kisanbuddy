@@ -1,0 +1,21 @@
+{
+  "common": {
+    "language": "भाषा",
+    "language_selected": "भाषा चयनित",
+    "voice_assist": "वॉयस सहायता",
+    "confirm": "पुष्टि करें",
+    "cancel": "रद्द करें"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "mobile": "मोबाइल नंबर",
+    "otp": "ओटीपी"
+  },
+  "booking": {
+    "browse_equipment": "उपकरण ब्राउज़ करें",
+    "select_date": "तारीख चुनें",
+    "select_time": "समय चुनें",
+    "duration_hours": "अवधि (घंटे)",
+    "hire_driver": "ड्राइवर किराए पर लें"
+  }
+}
